@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test and lint caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration.
+# .env holds API keys and the private Moodle feed URL, so it never belongs in git.
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Runtime state: SQLite databases, the weekly schedule file, exports and logs.
+data/
+*.sqlite3
+*.sqlite
+*.db
+*.log
+
+# Editors and operating system noise
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Assistant workspace scratch
+.qoder/
+
+# Ad hoc debug scripts and papers that are not part of the application.
+# Anchored to the root, so tests/ and docs/ stay tracked.
+/test.py
+/_repro.py
+/repro_exit_abort.py
+/ollama_smoke.py
+/*.docx

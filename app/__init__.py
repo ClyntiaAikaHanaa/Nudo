@@ -1,0 +1,1 @@
+"""SmartPlaner application package."""
